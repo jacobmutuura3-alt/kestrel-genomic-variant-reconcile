@@ -1,0 +1,14 @@
+[task]
+name = "rustlabs/genomic-variant-reconcile"
+
+[metadata]
+as_of = "2026-12-16"
+
+[environment]
+os = "linux"
+
+[verifier]
+environment_mode = "shared"
+
+[[artifacts]]
+source = "/app/output/result.json"
