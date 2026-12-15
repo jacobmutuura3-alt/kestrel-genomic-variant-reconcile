@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "controls": [
+    {
+      "name": "empty_output",
+      "script": "controls/check_empty.sh",
+      "expected_reward": 0
+    },
+    {
+      "name": "wrong_variant",
+      "script": "controls/check_wrong.sh",
+      "expected_reward": 0
+    }
+  ]
+}
