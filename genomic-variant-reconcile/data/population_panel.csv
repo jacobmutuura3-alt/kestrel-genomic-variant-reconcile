@@ -1,0 +1,4 @@
+variant_id,population_frequency,population,panel_note
+rs789012,0.00004,GLOBAL,Rare variant
+rs999888,0.15,GLOBAL,Common polymorphism
+noise_001,0.00001,GLOBAL,Rare; sequencing artifact candidate
