@@ -1,0 +1,6 @@
+##fileformat=VCFv4.2
+##source=ProjectKestrelSyntheticGenerator
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+1	105830	rs789012	A	G	25	PASS	GENE1;EFFECT=missense;CLINICAL=pathogenic
+7	55249071	rs999888	C	T	99	PASS	GENE2;EFFECT=synonymous
+12	25398284	noise_001	G	A	8	LowQual	GENE3;EFFECT=intron_variant
