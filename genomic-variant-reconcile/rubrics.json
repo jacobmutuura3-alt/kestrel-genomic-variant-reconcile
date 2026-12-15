@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "scoring_formula": "mean",
+  "oracle_min_score": 0.6,
+  "must_pass": [
+    {
+      "id": "correct_variant",
+      "weight": 1
+    }
+  ],
+  "must_have": [
+    {
+      "id": "evidence_reasoning",
+      "weight": 0
+    }
+  ],
+  "scoring_tiers": [
+    {
+      "min_score": 0.6,
+      "label": "Pass"
+    },
+    {
+      "min_score": 0,
+      "label": "Fail"
+    }
+  ]
+}
