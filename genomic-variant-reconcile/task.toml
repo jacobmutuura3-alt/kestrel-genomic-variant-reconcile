@@ -1,14 +1,52 @@
-schema_version = "1.4"
-artifacts = ["/app/output/result.json"]
-
-[task]
+ [task]
+version = "1.0.0"
 name = "rustlabs/genomic-variant-reconcile"
+description = "Identify pathogenic genomic variants from noisy data using population frequency reconciliation."
+authors = [{ name = "Task Author", email = "author@example.com" }]
+keywords = ["genomics", "variant-calling", "bioinformatics", "reasoning"]
 
 [metadata]
 as_of = "2026-12-16"
+domain = "Computational Biology"
+field = "Genomics"
+subfield = "Variant Analysis"
+oecd_fos_code = "3.02.04"
+env_type = "container"
+task_form = "identification"
+conflicts_of_interest = "None"
+expert_time_estimate_hours = 2.0
+source_url = ""
+
+[metadata.budget]
+step_limit = 50
+token_limit = 200000
+wall_clock_sec = 3600
+concurrency = 1
+
+[metadata.dependencies]
+external_services = []
+mcp_servers = []
+base_image = "python:3.11-slim@sha256:673719e071ecf27434fd2635bbd8d00f49f4fdd81f243143438a42ced8bedf60"
+packages = ["pandas==2.1.0"]
+
+[agent]
+timeout_sec = 3600
+
+[verifier]
+timeout_sec = 300
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
 
 [environment]
 os = "linux"
+network_mode = "no-network"
+build_timeout_sec = 600
+workdir = "/workspace"
+cpus = 1
+memory_mb = 512
+storage_mb = 1024
 
-[verifier]
-environment_mode = "shared"
+[[artifacts]]
+source = "/workspace/output/result.json"
