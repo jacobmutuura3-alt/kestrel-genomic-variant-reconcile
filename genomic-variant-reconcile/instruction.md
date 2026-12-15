@@ -10,7 +10,7 @@ The dataset contains sequencing artifacts, background polymorphisms, and biologi
 
 Provide your final determination as a JSON file at:
 
-`/app/output/result.json`
+`/workspace/output/result.json`
 
 The required JSON schema is:
 
