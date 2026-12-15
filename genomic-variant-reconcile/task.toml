@@ -1,4 +1,5 @@
 schema_version = "1.4"
+artifacts = ["/app/output/result.json"]
 
 [task]
 name = "rustlabs/genomic-variant-reconcile"
@@ -11,5 +12,3 @@ os = "linux"
 
 [verifier]
 environment_mode = "shared"
-
-artifacts = ["/app/output/result.json"]
