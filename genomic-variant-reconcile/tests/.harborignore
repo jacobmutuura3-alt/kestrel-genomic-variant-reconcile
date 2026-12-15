@@ -1,0 +1,2 @@
+# No local draft files are excluded from the verifier bundle.
+# Keep helpers.py and test.sh available to Harbor.
